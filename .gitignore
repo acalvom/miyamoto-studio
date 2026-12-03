@@ -1,0 +1,6 @@
+arena
+arena.exe
+solution-tests
+*.o
+.DS_Store
+.vscode/

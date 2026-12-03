@@ -1,0 +1,9 @@
+name: Build
+on: [push, pull_request]
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -std=c++17 -Wall -Wextra -Werror -Iinclude src/*.cpp -o arena
+      - run: printf '0\n' | ./arena --plain
