@@ -143,6 +143,9 @@ int main(int argc, char **argv)
     bool plain = argc > 1 && std::string(argv[1]) == "--plain";
     Game g;
     std::string choice;
+    std::cout << "Heroe: 1. Guerrero\n> ";
+    if (!std::getline(std::cin, choice) || choice != "1")
+        return 0;
     bool first = true;
     while (true)
     {

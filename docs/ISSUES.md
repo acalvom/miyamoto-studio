@@ -2,7 +2,15 @@
 
 Los códigos DA son identificadores internos; enlaza el número real de GitHub en cada PR.
 
-## DA-01 — Personalizar el titulo
+Consulta el [README](../README.md) para ver las fichas de personajes y los diagramas de dependencias.
+
+## Fase I — Misiones principales
+
+El selector inicial del Guerrero está preparado. DA-11 implementa la rotación de dos enemigos; DA-20 la ampliará.
+
+### DA-01 — Personalizar el titulo
+
+**XP:** 0 (demo docente, fuera de competición)
 
 **Historia:** Como jugador, quiero ver el nombre definitivo del juego.
 
@@ -14,7 +22,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Demo docente
 
-## DA-02 — Ataque base del guerrero
+### DA-02 — Ataque base del guerrero
+
+**XP:** 0 (demo docente, fuera de competición)
 
 **Historia:** Como jugador, quiero que mi guerrero tenga fuerza.
 
@@ -26,7 +36,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Inicio
 
-## DA-03 — Ataque del goblin
+### DA-03 — Ataque del goblin
+
+**XP:** 100
 
 **Historia:** Como jugador, quiero un enemigo capaz de atacar.
 
@@ -38,7 +50,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Inicio
 
-## DA-04 — Barra de salud
+### DA-04 — Barra de salud
+
+**XP:** 200
 
 **Historia:** Como jugador, quiero visualizar mi salud.
 
@@ -50,7 +64,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Inicio
 
-## DA-05 — Combate basico
+### DA-05 — Combate basico
+
+**XP:** 350
 
 **Historia:** Como jugador, quiero atacar al enemigo.
 
@@ -62,7 +78,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-06 — Consumir pociones
+### DA-06 — Consumir pociones
+
+**XP:** 200
 
 **Historia:** Como jugador, quiero recuperar salud.
 
@@ -74,7 +92,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-07 — Defensa del heroe
+### DA-07 — Defensa del heroe
+
+**XP:** 100
 
 **Historia:** Como jugador, quiero preparar una defensa.
 
@@ -86,7 +106,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-08 — Contraataque enemigo
+### DA-08 — Contraataque enemigo
+
+**XP:** 500
 
 **Historia:** Como jugador, quiero que el enemigo responda.
 
@@ -98,7 +120,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-09 — Habilidad especial
+### DA-09 — Habilidad especial
+
+**XP:** 350
 
 **Historia:** Como jugador, quiero un golpe poderoso con coste.
 
@@ -110,7 +134,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-10 — Recompensas
+### DA-10 — Recompensas
+
+**XP:** 350
 
 **Historia:** Como jugador, quiero obtener oro al vencer.
 
@@ -122,7 +148,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-11 — Encuentros polimorficos
+### DA-11 — Encuentros polimorficos
+
+**XP:** 500
 
 **Historia:** Como jugador, quiero enfrentar enemigos diferentes.
 
@@ -134,7 +162,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-12 — Progresion
+### DA-12 — Progresion
+
+**XP:** 350
 
 **Historia:** Como jugador, quiero subir de nivel por mis victorias.
 
@@ -146,7 +176,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-13 — Fuerza del dragon
+### DA-13 — Fuerza del dragon
+
+**XP:** 100
 
 **Historia:** Como jugador, quiero un dragon mas peligroso.
 
@@ -158,7 +190,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Cierre
 
-## DA-14 — Inventario visible
+### DA-14 — Inventario visible
+
+**XP:** 100
 
 **Historia:** Como jugador, quiero consultar mis recursos.
 
@@ -170,7 +204,9 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Cierre
 
-## DA-15 — Estadisticas visibles
+### DA-15 — Estadisticas visibles
+
+**XP:** 100
 
 **Historia:** Como jugador, quiero consultar mi progreso.
 
@@ -181,3 +217,105 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 **Rama:** `feat/da-15-statistics`
 
 **Ronda:** Cierre
+
+## Fase II - Nuevos enemigos y héroes
+
+Solo después de la ronda principal. Las clases nuevas se integran primero; su selección jugable llega en DA-20/21.
+
+### DA-16 — Añadir Esqueleto
+
+**Historia:** Como jugador, quiero disponer del personaje Esqueleto.
+
+**Criterios de aceptación:** Crear Skeleton derivada de Enemy; name() devuelve Esqueleto, power() devuelve 9, vida 45, reward() devuelve 15. No modificar game.h ni main.cpp. La integración jugable se realiza en otra misión.
+
+**Archivo:** `include/skeleton.h`
+
+**Rama:** `feat/da-16-skeleton`
+
+**Ronda:** Ampliación
+
+**XP:** 200
+
+### DA-17 — Añadir Orco
+
+**Historia:** Como jugador, quiero disponer del personaje Orco.
+
+**Criterios de aceptación:** Crear Orc derivada de Enemy; name() devuelve Orco, power() devuelve 18, vida 80, reward() devuelve 40. No modificar game.h ni main.cpp. La integración jugable se realiza en otra misión.
+
+**Archivo:** `include/orc.h`
+
+**Rama:** `feat/da-17-orc`
+
+**Ronda:** Ampliación
+
+**XP:** 200
+
+### DA-18 — Añadir Mago
+
+**Historia:** Como jugador, quiero disponer del personaje Mago.
+
+**Criterios de aceptación:** Crear Mage derivada de Character; name() devuelve Mago, power() devuelve 28. No modificar game.h ni main.cpp. La integración jugable se realiza en otra misión.
+
+**Archivo:** `include/mage.h`
+
+**Rama:** `feat/da-18-mage`
+
+**Ronda:** Ampliación
+
+**XP:** 200
+
+### DA-19 — Añadir Arquero
+
+**Historia:** Como jugador, quiero disponer del personaje Arquero.
+
+**Criterios de aceptación:** Crear Archer derivada de Character; name() devuelve Arquero, power() devuelve 24. No modificar game.h ni main.cpp. La integración jugable se realiza en otra misión.
+
+**Archivo:** `include/archer.h`
+
+**Rama:** `feat/da-19-archer`
+
+**Ronda:** Ampliación
+
+**XP:** 200
+
+### DA-20 — Ampliar encuentros
+
+**Historia:** Como jugador, quiero enfrentar cuatro tipos de enemigos.
+
+**Criterios de aceptación:** Tras DA-11, DA-16 y DA-17, rotar Goblin, Dragon, Esqueleto, Orco según wins % 4. Conservar guardas y reinicios. No cambiar main.cpp.
+
+**Archivo:** `src/next_enemy.cpp`
+
+**Rama:** `feat/da-20-roster`
+
+**Ronda:** Ampliación
+
+**XP:** 350
+
+### DA-21 — Seleccionar héroe
+
+**Historia:** Como jugador, quiero elegir Guerrero, Mago o Arquero.
+
+**Criterios de aceptación:** Tras DA-18 y DA-19, ampliar el selector inicial existente (1. Guerrero) a 1, 2 o 3; por defecto Guerrero; conservar Stats y usar unique_ptr<Character>. El dibujo genérico puede mantenerse.
+
+**Archivo:** `src/main.cpp`
+
+**Rama:** `feat/da-21-hero-select`
+
+**Ronda:** Ampliación
+
+**XP:** 350
+
+### DA-22 — Manual del jugador
+
+**Historia:** Como jugador, quiero consultar las acciones.
+
+**Criterios de aceptación:** Crear tabla de las ocho opciones 0–7 y explicar coste del especial, defensa, pociones y encuentros. No modificar código.
+
+**Archivo:** `docs/CONTROLES.md`
+
+**Rama:** `docs/da-22-controls`
+
+**Ronda:** Ampliación
+
+**XP:** 100
