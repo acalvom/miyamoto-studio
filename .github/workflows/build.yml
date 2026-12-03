@@ -6,4 +6,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: g++ -std=c++17 -Wall -Wextra -Werror -Iinclude src/*.cpp -o arena
-      - run: printf '0\n' | ./arena --plain
+      - run: printf '1\n0\n' | ./arena --plain

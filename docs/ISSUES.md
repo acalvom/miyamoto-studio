@@ -2,7 +2,13 @@
 
 Los códigos DA son identificadores internos; enlaza el número real de GitHub en cada PR.
 
-## DA-01 — Personalizar el titulo
+Consulta el [README](../README.md) para ver las fichas de personajes y los diagramas de dependencias.
+
+## Fase I — Misiones principales
+
+El selector inicial del Guerrero está preparado. DA-11 implementa la rotación de dos enemigos; DA-20 la ampliará.
+
+### DA-01 — Personalizar el titulo
 
 **XP:** 0 (demo docente, fuera de competición)
 
@@ -16,7 +22,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Demo docente
 
-## DA-02 — Ataque base del guerrero
+### DA-02 — Ataque base del guerrero
 
 **XP:** 0 (demo docente, fuera de competición)
 
@@ -30,7 +36,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Inicio
 
-## DA-03 — Ataque del goblin
+### DA-03 — Ataque del goblin
 
 **XP:** 100
 
@@ -44,7 +50,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Inicio
 
-## DA-04 — Barra de salud
+### DA-04 — Barra de salud
 
 **XP:** 200
 
@@ -58,7 +64,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Inicio
 
-## DA-05 — Combate basico
+### DA-05 — Combate basico
 
 **XP:** 350
 
@@ -72,7 +78,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-06 — Consumir pociones
+### DA-06 — Consumir pociones
 
 **XP:** 200
 
@@ -86,7 +92,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-07 — Defensa del heroe
+### DA-07 — Defensa del heroe
 
 **XP:** 100
 
@@ -100,7 +106,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-08 — Contraataque enemigo
+### DA-08 — Contraataque enemigo
 
 **XP:** 500
 
@@ -114,7 +120,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-09 — Habilidad especial
+### DA-09 — Habilidad especial
 
 **XP:** 350
 
@@ -128,7 +134,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-10 — Recompensas
+### DA-10 — Recompensas
 
 **XP:** 350
 
@@ -142,7 +148,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-11 — Encuentros polimorficos
+### DA-11 — Encuentros polimorficos
 
 **XP:** 500
 
@@ -156,7 +162,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-12 — Progresion
+### DA-12 — Progresion
 
 **XP:** 350
 
@@ -170,7 +176,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Hackathon
 
-## DA-13 — Fuerza del dragon
+### DA-13 — Fuerza del dragon
 
 **XP:** 100
 
@@ -184,7 +190,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Cierre
 
-## DA-14 — Inventario visible
+### DA-14 — Inventario visible
 
 **XP:** 100
 
@@ -198,7 +204,7 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Cierre
 
-## DA-15 — Estadisticas visibles
+### DA-15 — Estadisticas visibles
 
 **XP:** 100
 
@@ -212,11 +218,11 @@ Los códigos DA son identificadores internos; enlaza el número real de GitHub e
 
 **Ronda:** Cierre
 
-## Ampliaciones opcionales
+## Fase II - Nuevos enemigos y héroes
 
 Solo después de la ronda principal. Las clases nuevas se integran primero; su selección jugable llega en DA-20/21.
 
-## DA-16 — Añadir Esqueleto
+### DA-16 — Añadir Esqueleto
 
 **Historia:** Como jugador, quiero disponer del personaje Esqueleto.
 
@@ -230,7 +236,7 @@ Solo después de la ronda principal. Las clases nuevas se integran primero; su s
 
 **XP:** 200
 
-## DA-17 — Añadir Orco
+### DA-17 — Añadir Orco
 
 **Historia:** Como jugador, quiero disponer del personaje Orco.
 
@@ -244,7 +250,7 @@ Solo después de la ronda principal. Las clases nuevas se integran primero; su s
 
 **XP:** 200
 
-## DA-18 — Añadir Mago
+### DA-18 — Añadir Mago
 
 **Historia:** Como jugador, quiero disponer del personaje Mago.
 
@@ -258,7 +264,7 @@ Solo después de la ronda principal. Las clases nuevas se integran primero; su s
 
 **XP:** 200
 
-## DA-19 — Añadir Arquero
+### DA-19 — Añadir Arquero
 
 **Historia:** Como jugador, quiero disponer del personaje Arquero.
 
@@ -272,7 +278,7 @@ Solo después de la ronda principal. Las clases nuevas se integran primero; su s
 
 **XP:** 200
 
-## DA-20 — Ampliar encuentros
+### DA-20 — Ampliar encuentros
 
 **Historia:** Como jugador, quiero enfrentar cuatro tipos de enemigos.
 
@@ -286,11 +292,11 @@ Solo después de la ronda principal. Las clases nuevas se integran primero; su s
 
 **XP:** 350
 
-## DA-21 — Seleccionar héroe
+### DA-21 — Seleccionar héroe
 
 **Historia:** Como jugador, quiero elegir Guerrero, Mago o Arquero.
 
-**Criterios de aceptación:** Tras DA-18 y DA-19, seleccionar al iniciar con 1, 2 o 3; por defecto Guerrero; conservar Stats y usar unique_ptr<Character>. El dibujo genérico puede mantenerse.
+**Criterios de aceptación:** Tras DA-18 y DA-19, ampliar el selector inicial existente (1. Guerrero) a 1, 2 o 3; por defecto Guerrero; conservar Stats y usar unique_ptr<Character>. El dibujo genérico puede mantenerse.
 
 **Archivo:** `src/main.cpp`
 
@@ -300,7 +306,7 @@ Solo después de la ronda principal. Las clases nuevas se integran primero; su s
 
 **XP:** 350
 
-## DA-22 — Manual del jugador
+### DA-22 — Manual del jugador
 
 **Historia:** Como jugador, quiero consultar las acciones.
 
