@@ -6,7 +6,7 @@ git pull --ff-only origin main
 git switch -c feat/da-02-warrior
 # Editar, compilar y probar
 git status
-git add src/warrior.cpp
+git add include/warrior.h
 git commit -m "feat: implement warrior power"
 git push -u origin feat/da-02-warrior
 ```
