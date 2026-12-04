@@ -26,27 +26,41 @@ El prototipo compila desde el principio, pero las mecánicas pendientes se activ
 
 ```mermaid
 classDiagram
-Character <|-- Warrior
+Character <|-- Hero
 Character <|-- Enemy
+Hero <|-- Warrior
 Enemy <|-- Goblin
 Enemy <|-- Dragon
-Game *-- Character : hero
+Game *-- Hero : hero
 Game *-- Enemy : enemy
-Game *-- Stats : player
 class Character {
   <<abstract>>
+  +int hp
+  +int maxHp
   +name()
   +power()
+}
+class Hero {
+  <<abstract>>
+  +int gold
+  +int potions
+  +int level
+  +bool defending
 }
 class Enemy {
   <<abstract>>
   +reward()
 }
+class Game {
+  +int wins
+  +bool rewarded
+  +string message
+}
 ```
 
-- `Character` y `Enemy` son abstractas.
+- `Character`, `Hero` y `Enemy` son abstractas.
 - `Game` posee los personajes mediante `std::unique_ptr`.
-- La vida del héroe está en `Stats`.
+- La vida es común a `Character`; `Hero` contiene recursos y nivel. `Game` registra victorias y el estado del encuentro.
 - El botín (_loot_) es la recompensa en oro tras vencer.
 
 ### Dependencias funcionales
@@ -83,27 +97,39 @@ Las flechas indican dependencias para probar, no necesariamente para programar. 
 
 ```mermaid
 classDiagram
-Character <|-- Warrior
-Character <|-- Mage
-Character <|-- Archer
+Character <|-- Hero
 Character <|-- Enemy
+Hero <|-- Warrior
+Hero <|-- Mage
+Hero <|-- Archer
 Enemy <|-- Goblin
 Enemy <|-- Dragon
 Enemy <|-- Skeleton
 Enemy <|-- Orc
-Game *-- Character : hero
+Game *-- Hero : hero
 Game *-- Enemy : enemy
-Game *-- Stats : player
 class Character {
   <<abstract>>
+  +int hp
+  +int maxHp
   +name()
   +power()
 }
+class Hero {
+  <<abstract>>
+  +int gold
+  +int potions
+  +int level
+  +bool defending
+}
 class Enemy {
   <<abstract>>
-  +hp
-  +maxHp
   +reward()
+}
+class Game {
+  +int wins
+  +bool rewarded
+  +string message
 }
 ```
 
@@ -120,10 +146,35 @@ flowchart TD
 ```
 
 - DA-20 comienza después de DA-11, DA-16 y DA-17;
-- DA-17 modifica `next_enemy.cpp`.
+- DA-20 modifica `next_enemy.cpp`.
 - DA-21 comienza después de DA-18 y DA-19; modifica `main.cpp`.
 
-Las ilustraciones representan los objetivos de cada fase; el juego usa dibujos ASCII genéricos.
+Las ilustraciones representan los objetivos de cada fase; el juego usa dibujos ASCII específicos de cada personaje, preparados en `render.h`.
+
+### Dependencias de cabeceras
+
+```mermaid
+flowchart TD
+  H[hero.h] --> C[character.h]
+  E[enemy.h] --> C
+  W[warrior.h] --> H
+  G[goblin.h] --> E
+  D[dragon.h] --> E
+  GM[game.h] --> W
+  GM --> G
+  GM --> H
+  GM --> E
+  R[render.h] --> GM
+  M[main.cpp] --> R
+  N[next_enemy.cpp] --> D
+  N --> GM
+  MG[mage.h - fase II] --> H
+  AR[archer.h - fase II] --> H
+  SK[skeleton.h - fase II] --> E
+  OR[orc.h - fase II] --> E
+```
+
+Las flechas indican inclusión o dependencia de archivos. Las cuatro clases de fase II todavía no existen en la base. Los atributos son públicos para simplificar el taller; los personajes pequeños se implementan íntegramente en sus cabeceras. No hay `using namespace std` en cabeceras.
 
 ## 🚀 Cómo empezar
 
@@ -167,8 +218,13 @@ Si tu terminal no admite colores ANSI, usa `./arena --plain`. En Windows con Min
 ## 📂 Organización
 
 ```text
-include/game.h       Declaraciones y modelo
-src/main.cpp         Bucle del juego e interfaz
+include/character.h  Clase abstracta común
+include/hero.h       Estado del héroe
+include/enemy.h      Clase abstracta de enemigos
+include/*.h          Un archivo por personaje
+include/game.h       Estado de la partida y declaraciones
+include/render.h     Interfaz visual ya implementada
+src/main.cpp         Bucle y coordinación del juego
 src/*.cpp            Mecánicas asignadas a las tareas
 docs/ISSUES.md       Backlog y criterios de aceptación
 docs/GIT.md          Guía de trabajo
@@ -189,7 +245,7 @@ git switch main
 git pull --ff-only origin main
 git switch -c feat/da-02-warrior
 # Implementar y comprobar la tarea
-git add src/warrior.cpp
+git add include/warrior.h
 git commit -m "feat: implement warrior power"
 git push -u origin feat/da-02-warrior
 ```
@@ -205,6 +261,7 @@ Consulta las puntuaciones de [ISSUES.md](docs/ISSUES.md). Solo se suman al fusio
 
 ## 📚 Material de trabajo
 
+- [Dinámica y flujo del videojuego](docs/FLUJO-JUEGO.md)
 - [Historias de usuario](docs/ISSUES.md)
 - [Guía de Git](docs/GIT.md)
 - [Teoría de Git y GitHub](docs/TEORIA-GIT.md)

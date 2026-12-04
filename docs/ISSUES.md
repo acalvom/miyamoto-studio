@@ -30,7 +30,7 @@ El selector inicial del Guerrero está preparado. DA-11 implementa la rotación 
 
 **Criterios de aceptación:** Devolver 20 puntos de ataque.
 
-**Archivo:** `src/warrior.cpp`
+**Archivo:** `include/warrior.h`
 
 **Rama:** `feat/da-02-warrior`
 
@@ -44,7 +44,7 @@ El selector inicial del Guerrero está preparado. DA-11 implementa la rotación 
 
 **Criterios de aceptación:** Devolver 12 puntos de ataque.
 
-**Archivo:** `src/goblin.cpp`
+**Archivo:** `include/goblin.h`
 
 **Rama:** `feat/da-03-goblin`
 
@@ -56,7 +56,7 @@ El selector inicial del Guerrero está preparado. DA-11 implementa la rotación 
 
 **Historia:** Como jugador, quiero visualizar mi salud.
 
-**Criterios de aceptación:** Mostrar diez caracteres entre corchetes; limitar el valor entre cero y diez.
+**Criterios de aceptación:** Mostrar diez caracteres entre corchetes, con # para vida y . para huecos; redondear hacia abajo y limitar entre cero y diez; si maxHp no es positivo, devolver una barra vacía.
 
 **Archivo:** `src/bar.cpp`
 
@@ -140,7 +140,7 @@ El selector inicial del Guerrero está preparado. DA-11 implementa la rotación 
 
 **Historia:** Como jugador, quiero obtener oro al vencer.
 
-**Criterios de aceptación:** Si enemigo derrotado y no recompensado, sumar reward(), una victoria y marcar rewarded.
+**Criterios de aceptación:** Si enemigo derrotado y no recompensado, sumar reward() al oro del héroe, incrementar wins de Game y marcar rewarded.
 
 **Archivo:** `src/loot.cpp`
 
@@ -168,7 +168,7 @@ El selector inicial del Guerrero está preparado. DA-11 implementa la rotación 
 
 **Historia:** Como jugador, quiero subir de nivel por mis victorias.
 
-**Criterios de aceptación:** Nivel objetivo 1+wins/2; por nivel ganado aumentar maxHp y hp en 10. No repetir mejora.
+**Criterios de aceptación:** Nivel objetivo 1+wins/2 (wins de Game); por nivel ganado aumentar maxHp y hp en 10. No repetir mejora.
 
 **Archivo:** `src/level.cpp`
 
@@ -184,7 +184,7 @@ El selector inicial del Guerrero está preparado. DA-11 implementa la rotación 
 
 **Criterios de aceptación:** Devolver 24 puntos de ataque.
 
-**Archivo:** `src/dragon.cpp`
+**Archivo:** `include/dragon.h`
 
 **Rama:** `feat/da-13-dragon`
 
@@ -254,7 +254,7 @@ Solo después de la ronda principal. Las clases nuevas se integran primero; su s
 
 **Historia:** Como jugador, quiero disponer del personaje Mago.
 
-**Criterios de aceptación:** Crear Mage derivada de Character; name() devuelve Mago, power() devuelve 28. No modificar game.h ni main.cpp. La integración jugable se realiza en otra misión.
+**Criterios de aceptación:** Crear Mage derivada de Hero; name() devuelve Mago, power() devuelve 28. No modificar game.h ni main.cpp. La integración jugable se realiza en otra misión.
 
 **Archivo:** `include/mage.h`
 
@@ -268,7 +268,7 @@ Solo después de la ronda principal. Las clases nuevas se integran primero; su s
 
 **Historia:** Como jugador, quiero disponer del personaje Arquero.
 
-**Criterios de aceptación:** Crear Archer derivada de Character; name() devuelve Arquero, power() devuelve 24. No modificar game.h ni main.cpp. La integración jugable se realiza en otra misión.
+**Criterios de aceptación:** Crear Archer derivada de Hero; name() devuelve Arquero, power() devuelve 24. No modificar game.h ni main.cpp. La integración jugable se realiza en otra misión.
 
 **Archivo:** `include/archer.h`
 
@@ -296,7 +296,7 @@ Solo después de la ronda principal. Las clases nuevas se integran primero; su s
 
 **Historia:** Como jugador, quiero elegir Guerrero, Mago o Arquero.
 
-**Criterios de aceptación:** Tras DA-18 y DA-19, ampliar el selector inicial existente (1. Guerrero) a 1, 2 o 3; por defecto Guerrero; conservar Stats y usar unique_ptr<Character>. El dibujo genérico puede mantenerse.
+**Criterios de aceptación:** Tras DA-18 y DA-19, ampliar el selector inicial existente (1. Guerrero) a 1, 2 o 3; por defecto Guerrero; conservar el estado dentro de Hero y usar unique_ptr<Hero>. La interfaz ya selecciona el dibujo automáticamente.
 
 **Archivo:** `src/main.cpp`
 
