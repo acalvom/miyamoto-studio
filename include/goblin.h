@@ -9,6 +9,6 @@ public:
 
   std::string name() const override { return "Goblin"; }
   // TODO DA-03: Implementar la fuerza de ataque
-  int power() const override { return 0; }
+  int power() const override { return 12; }
   int reward() const override { return 25; }
 };
