@@ -1,15 +1,16 @@
 #include "game.h"
-Hero _hero;
-Enemy _enemy;
 
+// TODO DA-05: Combate basico
 void attack(Game& g)
 {
-    g.message = "Ataque pendiente";
-
-    if (_hero.hp = < 0 || _enemy.hp <= 0)
+    if (g.hero->hp = < 0 || g.enemy->hp <= 0)
+        g.message = "No se realizo ningun ataque"
         return;
 
-    _enemy.hp -= _hero.power();
+    g.enemy->hp -= g.hero->power();
 
-    if (_enemy.hp < 0) _enemy.hp = 0;
+    if (g.enemy->hp < 0) g.enemy->hp = 0;
+    g.message = "Ataque realizado";
+
+
 }

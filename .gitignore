@@ -4,3 +4,4 @@ solution-tests
 *.o
 .DS_Store
 .vscode/
+.vs/
