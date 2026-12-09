@@ -6,18 +6,13 @@
 #include "hero.h"
 #include "enemy.h"
 #include "warrior.h"
-#include "archer.h"
 #include "goblin.h"
-#include "skeleton.h"
-#include "orc.h"
 
 struct Game
 {
     std::unique_ptr<Hero> hero = std::make_unique<Warrior>();
-    std::unique_ptr<Hero> hero = std::make_unique<Archer>();
     std::unique_ptr<Enemy> enemy = std::make_unique<Goblin>();
-    std::unique_ptr<Enemy> enemy = std::make_unique<Skeleton>();
-    std::unique_ptr<Enemy> enemy = std::make_unique<Orc>();
+ 
 
     int wins = 0;
     bool rewarded = false;
