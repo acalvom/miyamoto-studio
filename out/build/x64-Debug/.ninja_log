@@ -1,0 +1,24 @@
+# ninja log v7
+15	48	8185351859737019	C:/Users/Alumno/source/repos/miyamoto-studio/out/build/x64-Debug/CMakeFiles/cmake.verify_globs	fc3747b7549b6800
+68	545	8185351073314087	CMakeFiles/arena.dir/src/enemy_turn.cpp.obj	df997f9216c2355f
+84	549	8185351073474169	CMakeFiles/arena.dir/src/level.cpp.obj	fe40b926dce3d761
+73	551	8185351073418817	CMakeFiles/arena.dir/src/heal.cpp.obj	725311fa5f6eca6a
+112	553	8185351073800083	CMakeFiles/arena.dir/src/special.cpp.obj	7f0bafeaa7e293e8
+101	556	8185351073697464	CMakeFiles/arena.dir/src/next_enemy.cpp.obj	6014c2a214a1a81d
+62	558	8185351073314087	CMakeFiles/arena.dir/src/defend.cpp.obj	7666cfdb8a200a93
+117	561	8185351073831390	CMakeFiles/arena.dir/src/statistics.cpp.obj	b269a2939675c19c
+89	564	8185351073582032	CMakeFiles/arena.dir/src/loot.cpp.obj	77d0aa5cdf8702db
+123	567	8185351073887679	CMakeFiles/arena.dir/src/title.cpp.obj	6a9a6c19832654bd
+57	569	8185351073191203	CMakeFiles/arena.dir/src/bar.cpp.obj	452f869fd69fd90b
+79	573	8185351073474169	CMakeFiles/arena.dir/src/inventory.cpp.obj	9feb1c4e72a6a737
+95	902	8185351073642213	CMakeFiles/arena.dir/src/main.cpp.obj	f2115632edb64e19
+51	500	8185351860069862	CMakeFiles/arena.dir/src/attack.cpp.obj	70a2542f6bcc395d
+502	1135	8185351864524609	arena.exe	6af16e387f82fbba
+8	41	8185356853581583	C:/Users/Alumno/source/repos/miyamoto-studio/out/build/x64-Debug/CMakeFiles/cmake.verify_globs	fc3747b7549b6800
+31	62	8185357107811393	C:/Users/Alumno/source/repos/miyamoto-studio/out/build/x64-Debug/CMakeFiles/cmake.verify_globs	fc3747b7549b6800
+65	498	8185357108129199	CMakeFiles/arena.dir/src/attack.cpp.obj	70a2542f6bcc395d
+500	793	8185357112437029	arena.exe	6af16e387f82fbba
+19	51	8185357311847293	C:/Users/Alumno/source/repos/miyamoto-studio/out/build/x64-Debug/CMakeFiles/cmake.verify_globs	fc3747b7549b6800
+54	490	8185357312225316	CMakeFiles/arena.dir/src/attack.cpp.obj	70a2542f6bcc395d
+491	745	8185357316611007	arena.exe	6af16e387f82fbba
+19	49	8185357870687892	C:/Users/Alumno/source/repos/miyamoto-studio/out/build/x64-Debug/CMakeFiles/cmake.verify_globs	fc3747b7549b6800
