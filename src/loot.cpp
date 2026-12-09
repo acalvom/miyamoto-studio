@@ -1,7 +1,7 @@
 #include "game.h"
 
 // TODO DA-10: Recompensas
-void loot(Game& g)
+void loot(Game &g)
 {
 	if (!g.rewarded && enemy.life)
 	{
