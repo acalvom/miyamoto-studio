@@ -12,6 +12,7 @@ struct Game
 {
     std::unique_ptr<Hero> hero = std::make_unique<Warrior>();
     std::unique_ptr<Enemy> enemy = std::make_unique<Goblin>();
+ 
 
     int wins = 0;
     bool rewarded = false;
